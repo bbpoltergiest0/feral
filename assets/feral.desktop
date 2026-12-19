@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Feral
+GenericName=Quick notes and cross-device drop
+Comment=Seven quick notes and a private cross-device drop
+Exec=feral
+Icon=feral
+Terminal=false
+Categories=Utility;TextTools;
+Keywords=notes;drop;clipboard;sync;
+StartupNotify=true
+StartupWMClass=com.local.feral

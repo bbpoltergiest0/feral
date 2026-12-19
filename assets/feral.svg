@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Feral — Daybreak</title>
+  <g transform="translate(32 32) scale(.9375)">
+    <defs>
+      <linearGradient id="base" x1="0.52" y1="0" x2="0.46" y2="1">
+        <stop offset="0" stop-color="#9141df"/>
+        <stop offset="0.4" stop-color="#af65fa"/>
+        <stop offset="0.75" stop-color="#d99cff"/>
+        <stop offset="1" stop-color="#f8e6ff"/>
+      </linearGradient>
+      <radialGradient id="spot1" cx="562" cy="86" r="531" gradientUnits="userSpaceOnUse" gradientTransform="translate(562 86) rotate(0) scale(1 0.62) translate(-562 -86)">
+        <stop offset="0" stop-color="#ebc8ff" stop-opacity="0.63"/>
+        <stop offset="0.42" stop-color="#e0adff" stop-opacity="0.5"/>
+        <stop offset="1" stop-color="#bf87ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect rx="230" width="1024" height="1024" fill="url(#base)"/>
+    <rect rx="230" width="1024" height="1024" fill="url(#spot1)"/>
+    <g transform="translate(49.52 43.88) scale(.73884 .74072)" fill="#030306" stroke-linejoin="round">
+    <path d="M149 458 C106 288 138 107 194 43 Q215 11 253 33
+    C336 83 399 145 480 235 Q625 185 776 235
+    C849 149 947 60 990 35 Q1031 8 1059 55 C1103 133 1139 299 1101 458
+    C1180 468 1232 544 1230 634 C1228 703 1197 758 1144 792
+    C1081 1008 886 1200 628 1200 C393 1200 170 1018 108 787
+    C55 752 22 693 22 626 C22 539 74 478 149 458Z"/>
+    <path fill="#ffffff" d="M132 770
+      C79 738 44 685 46 621 C49 535 105 473 178 478 C267 483 293 574 326 652
+      Q428 780 575 754 L648 686 L714 753 Q918 794 972 588
+      C1003 470 1096 449 1158 507 C1226 571 1230 706 1125 776
+      C1064 981 868 1168 628 1168 C365 1168 183 966 132 770Z"/>
+    <path d="M179 584 C122 787 404 1170 714 1097
+      C914 1050 1117 748 1075 582 L1049 577
+      C1029 734 879 944 719 905 Q681 896 686 860 L668 857
+      C675 903 636 923 577 919 C391 907 239 738 204 581Z"/>
+    <path d="M106 625 C115 537 234 535 264 620 Q266 627 260 622 Q178 549 111 627 Q105 633 106 625Z
+      M998 618 C1017 539 1134 533 1147 618 Q1148 627 1142 622 Q1065 549 1003 619 Q996 625 998 618Z"/>
+    <path fill="#ffffff" stroke="#030306" stroke-width="17" d="M637 422
+      C641 333 706 252 780 252 C898 252 975 455 971 573 C967 703 889 832 801 830
+      C732 829 682 772 653 673Z"/>
+    <path fill="#ffffff" stroke="#030306" stroke-width="17" d="M282 467
+      C284 334 389 253 471 251 C567 248 653 371 660 568
+      C664 716 620 835 523 835 C400 835 279 622 282 467Z"/>
+    <g id="pupils">
+      <g transform="translate(497 540) rotate(-8)">
+        <path fill="none" stroke="#030306" stroke-width="39" stroke-linecap="round" stroke-linejoin="round" d="M34 -211 L-39 -149 L39 -88 L-39 -27 L39 34 L-39 95 L39 156 L-34 217"/>
+      </g>
+      <g transform="translate(810 540) rotate(-8)">
+        <path fill="none" stroke="#030306" stroke-width="39" stroke-linecap="round" stroke-linejoin="round" d="M34 -211 L-39 -149 L39 -88 L-39 -27 L39 34 L-39 95 L39 156 L-34 217"/>
+      </g>
+    </g>
+    <path d="M585 811 C580 753 678 735 732 772 C788 811 733 880 659 871 C617 866 586 846 585 811Z"/>
+    <path fill="#ffffff" d="M620 796 C615 775 691 760 703 779 C717 799 679 784 639 802 Q623 809 620 796Z"/>
+    <path stroke="#030306" stroke-width="47" d="M815 940 C873 943 917 980 943 1036
+      C980 1114 948 1195 899 1218 C846 1244 785 1222 744 1158
+      C705 1097 700 1020 610 1031 L632 973Z"/>
+    <path fill="#fb5185" d="M524 1068 C533 1006 590 940 664 940 C738 940 827 997 862 1085
+   C853 1004 796 954 725 933 C811 900 904 955 943 1036
+   C980 1114 948 1195 899 1218 C846 1244 785 1222 744 1158
+   C705 1097 700 1020 610 1031 Q652 1035 674 1066 Q602 1094 524 1068Z"/>
+  </g>
+  </g>
+</svg>

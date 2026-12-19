@@ -1,0 +1,44 @@
+[Unit]
+Description=feral private clipboard relay
+After=network-online.target
+Wants=network-online.target
+
+# State directory & DynamicUser alignment:
+# With DynamicUser=yes + StateDirectory=feral-relay, systemd stores real state in
+# /var/lib/private/feral-relay and creates a /var/lib/feral-relay -> private/feral-relay
+# symlink, automatically assigning ownership to the dynamic UID on start.
+#
+# Initialize directly in /var/lib/private/feral-relay (do NOT pre-create a regular
+# /var/lib/feral-relay directory, which collides with systemd's symlink):
+#   install -d -m 0700 /var/lib/private
+#   /usr/local/bin/feral-relay init <PRIVATE_IPV4> /var/lib/private/feral-relay
+#   install -m 0600 <devices-file> /var/lib/private/feral-relay/devices
+# Keep `identity` mode 0600 (set by `feral-relay init`) and the state dir mode 0700.
+#
+# Alternative (pre-existing regular /var/lib/feral-relay directory):
+# Replace DynamicUser=yes with a dedicated static User=feral-relay / Group=feral-relay
+# and `chown -R feral-relay:feral-relay /var/lib/feral-relay && chmod 0700 /var/lib/feral-relay`.
+
+[Service]
+Type=simple
+DynamicUser=yes
+StateDirectory=feral-relay
+StateDirectoryMode=0700
+EnvironmentFile=/etc/feral-relay.conf
+ExecStart=/usr/local/bin/feral-relay serve ${FERAL_ADDRESS} ${STATE_DIRECTORY}
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_INET AF_UNIX
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+LimitCORE=0
+
+[Install]
+WantedBy=multi-user.target

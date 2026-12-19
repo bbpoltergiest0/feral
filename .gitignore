@@ -1,0 +1,28 @@
+.DS_Store
+/target/
+/Feral.app/
+/.app-stage.*/
+/.linux-stage.*/
+/feral-linux-*.tar.gz
+__pycache__/
+
+# Local configuration and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+feral-relay.conf
+
+# Desktop and relay state, including custom FERAL_STORAGE_DIR paths
+identity
+device.pub
+relay.pub
+devices
+feed/
+tab[1-7].md
+window-size
+shortcuts
+muted

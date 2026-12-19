@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+      <linearGradient id="base" x1="0.52" y1="0" x2="0.46" y2="1">
+        <stop offset="0" stop-color="#9141df"/>
+        <stop offset="0.4" stop-color="#af65fa"/>
+        <stop offset="0.75" stop-color="#d99cff"/>
+        <stop offset="1" stop-color="#f8e6ff"/>
+      </linearGradient>
+      <radialGradient id="spot1" cx="562" cy="86" r="531" gradientUnits="userSpaceOnUse" gradientTransform="translate(562 86) rotate(0) scale(1 0.62) translate(-562 -86)">
+        <stop offset="0" stop-color="#ebc8ff" stop-opacity="0.63"/>
+        <stop offset="0.42" stop-color="#e0adff" stop-opacity="0.5"/>
+        <stop offset="1" stop-color="#bf87ff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="1024" height="1024" fill="url(#base)"/>
+    <rect width="1024" height="1024" fill="url(#spot1)"/>
+</svg>

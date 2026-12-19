@@ -1,0 +1,48 @@
+[package]
+name = "feral"
+version = "0.4.0"
+description = "Seven local notes and a shared drop for macOS and Linux"
+license = "MIT"
+edition = "2024"
+rust-version = "1.99"
+publish = false
+default-run = "feral"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:rune", "dep:rune-kit", "dep:rune-notify", "dep:rune-theme-opencode"]
+preview = ["desktop", "rune/devtools"]
+
+[[bin]]
+name = "feral"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+rustix = { version = "1", features = ["fs"] }
+rune = { optional = true, git = "https://github.com/anomalyco/rune", rev = "9abba7e5047e649493a4cfd80df465f4b9054398", default-features = false, features = [
+    "accessibility", "cpu-boot", "dbus", "desktop-shell", "icons",
+    "layer-effects", "metal-backend", "partial-damage", "png",
+    "retained-paint", "text-edit", "text-full", "x11"
+] }
+rune-kit = { optional = true, git = "https://github.com/anomalyco/rune", rev = "9abba7e5047e649493a4cfd80df465f4b9054398", default-features = false }
+rune-notify = { optional = true, git = "https://github.com/anomalyco/rune", rev = "9abba7e5047e649493a4cfd80df465f4b9054398" }
+rune-theme-opencode = { optional = true, git = "https://github.com/anomalyco/rune", rev = "9abba7e5047e649493a4cfd80df465f4b9054398", features = ["slim-web-icons"] }
+base64 = "0.22"
+snow = "0.10"
+curve25519-dalek = "5.1"
+socket2 = "0.6"
+zeroize = "1"
+tempfile = "3"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "9abba7e5047e649493a4cfd80df465f4b9054398", default-features = false, features = ["headless"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = true
+lto = "thin"
