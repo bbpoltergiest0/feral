@@ -2,14 +2,15 @@
 
 <p align="center">A scratchpad for macOS and Linux. Keep notes local and send text, links or images between computers.</p>
 
-[![Feral syncs poster dimensions and a concert photo between a laptop and a desktop](docs/feral.webp)](docs/feral.mp4)
+[![Switching between three notes in Feral, then using Drop to sync text and a photo between two computers](docs/feral.webp)](https://cdn.jsdelivr.net/gh/bbpoltergiest0/feral@main/docs/feral.mp4)
 
 <p align="center">
   <sub><a href="https://www.akashicbooks.com/catalog/gef_proofs/#attachment_33646">H.R. of Bad Brains at CBGB</a>, New York City, circa 1982. Photograph © <a href="https://burningflags.com/contact/">Glen E. Friedman</a>. Feral’s MIT license excludes this photograph.</sub>
 </p>
 
 <p align="center">
-  <a href="docs/feral.mp4">Watch the 18-second demo</a> ·
+  <a href="https://cdn.jsdelivr.net/gh/bbpoltergiest0/feral@main/docs/feral.mp4">Watch the full demo (18s)</a> ·
+  <a href="https://github.com/bbpoltergiest0/feral/raw/refs/heads/main/docs/feral.mp4">Download MP4 (1080p)</a> ·
   <a href="docs/desktop.md">Shortcuts</a> ·
   <a href="docs/relay.md">Pair computers</a> ·
   <a href="LICENSE">MIT license</a>
